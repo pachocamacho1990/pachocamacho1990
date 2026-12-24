@@ -1,24 +1,46 @@
-# Hi there visitor, I'm Francisco 👋
+<div align="center">
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-camacho-29b0b942/)
-[![GitHub followers](https://img.shields.io/github/followers/pachocamacho1990?style=for-the-badge&logo=github)](https://github.com/pachocamacho1990?tab=followers)
+# Francisco Camacho
 
-## 🚀 About Me
+**Astrophysicist · Startup founder · Anthropic community ambassador in Colombia**
 
-Astrophysicist, startup founder, and Anthropic community ambassador in Colombia, with over a decade in Latin America's technology ecosystem. At Platzi he built the platform's first machine learning systems and led the data science team; as co-founder of Hunty he built an AI system that lets large enterprises automate their recruiting and selection processes intelligently and at scale, earning recognition from accelerator programs including Google for Startups and the AWS Generative AI Startup Program. Before his life in the startup ecosystem, he worked in consulting as a Google Cloud Certified Data Engineer, building machine learning solutions for major industries. As a scientist, he spent several years researching astrophysical plasmas and space turbulence, collaborating with leading supercomputing laboratories at NASA Ames and the University of São Paulo in Brazil. His trajectory reflects a continuous effort to unify the best of all his worlds — scientist, consultant, and startup founder — turning complex technical knowledge into tangible products that impact the lives of millions.
+[AI Builder School](https://www.builder-school.academy) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/francisco-camacho-29b0b942/) &nbsp;·&nbsp; [X](https://x.com/el_pachocamacho) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@franciscocamacho1990)
 
-**Previous:** 
- - Co-Founder & CTO at [Hunty](https://hunty.com) - Scaled platform from MVP to ISO 27001-certified enterprise solution
- - CTO at [Humanolab](https://humanolab.ai) - Hands-on technical lead at an early stage startup. Personally built and shipped production code fast by leveraging AI tooling heavily across the stack, an AI-native development workflow that compressed delivery from weeks to days. 
+</div>
 
-**Current:**
+<br>
 
-- AI Builder School [website](https://www.builder-school.academy)
-- Building in Stealth something awesome, stay tuned .... 
+I turn complex technical knowledge into products people use. I've spent over a decade in Latin America's technology ecosystem, working as a scientist, a consultant and a founder.
 
-- 📫 How to reach me: [@el_pachocamacho](https://x.com/el_pachocamacho)
-         
-## 🔬 Research & Learning
-         
-- **Lablab.ai Hackaton Space:** [Solutions created with AI tools](https://lablab.ai/event/lablab-ai-hackaton-space)
-- **Blog and sharing spaces:** [Academic space](https://www.youtube.com/@franciscocamacho1990) I opened some years ago for my students
+## Now: AI Builder School
+
+I teach professionals to delegate complete projects to AI agents and get results they can trust, no programming background required. Workshops run on a platform I'm building, where an agent called **Casimiro** coordinates Claude Code, Codex and Antigravity in the cloud.
+
+<a href="https://www.builder-school.academy">
+  <img src="assets/builder-school-game.webp" width="100%" alt="The AI Builder School platform: Casimiro, Antigravity and Claude Code working side by side while a 3D stealth game runs in the built-in browser">
+</a>
+
+<p align="center"><sub><b>A 3D stealth game.</b> Two coding agents build and test it while it runs in the same workspace.</sub></p>
+
+<a href="https://www.builder-school.academy">
+  <img src="assets/builder-school-weather.webp" width="100%" alt="Casimiro deciding which agent should take a task, next to a live weather map of Colombia">
+</a>
+
+<p align="center"><sub><b>A weather map of Colombia.</b> Casimiro picks the right agent for the next task and hands it over.</sub></p>
+
+I'm also building something else in stealth. Stay tuned.
+
+## Before
+
+| | |
+|:--|:--|
+| **[Humanolab](https://humanolab.ai)** <br> CTO | Hands-on technical lead at an early-stage startup. Shipped production code with an AI-native workflow that cut delivery from weeks to days. |
+| **[Hunty](https://hunty.com)** <br> Co-founder & CTO | Built an AI system that automates recruiting for large enterprises, and took it from MVP to an ISO 27001-certified platform. Recognized by Google for Startups and the AWS Generative AI Startup Program. |
+| **Platzi** <br> Data science lead | Built the platform's first machine learning systems and led the data science team. |
+| **Consulting** <br> Data engineer | Google Cloud Certified. Built machine learning solutions for major industries. |
+| **Research** <br> Astrophysics | Studied astrophysical plasmas and space turbulence, collaborating with supercomputing laboratories at NASA Ames and the University of São Paulo. |
+
+## Elsewhere
+
+- [Lablab.ai hackathon space](https://lablab.ai/event/lablab-ai-hackaton-space): solutions created with AI tools
+- [Academic channel](https://www.youtube.com/@franciscocamacho1990): lessons I started recording for my students
