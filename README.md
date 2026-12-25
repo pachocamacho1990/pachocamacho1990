@@ -34,6 +34,12 @@ Specializations used to be walls. Every trade had its own language, its own tool
 
 <p align="center"><sub><b>A live weather map of Colombia, built in Casimiro.</b> Asked which agent should take the next task, Casimiro chooses one and hands it over. 46 automated checks decide when the work is done.</sub></p>
 
+<a href="https://www.builder-school.academy">
+  <img src="assets/builder-school-sun.webp" width="100%" alt="Casimiro splitting work between Claude Code and Antigravity, next to a simulation of the radial magnetic field in the Sun's convection zone evolving in the built-in browser">
+</a>
+
+<p align="center"><sub><b>A magnetohydrodynamics simulation of the Sun's convection zone, built in Casimiro.</b> Casimiro splits the work by what each agent does best: Claude Code checks every boundary condition against the Julia solver, while Antigravity redesigns the panel and the viewer.</sub></p>
+
 We teach the method in in-person workshops, and Casimiro keeps building with you after the workshop ends.
 
 I'm also building something else in stealth. Stay tuned.
